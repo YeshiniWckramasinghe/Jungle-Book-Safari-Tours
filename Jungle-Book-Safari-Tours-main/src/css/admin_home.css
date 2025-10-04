@@ -1,0 +1,83 @@
+.container {
+    margin: 40px;
+}
+
+.hello {
+    padding-top: 30px;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+h2, h3 {
+    font-family: Georgia;
+}
+
+hr {
+    display: block;
+    background-color: black;
+    color: black;
+}
+
+.booking_heading {
+    /* padding: 20px; */
+    margin-left: 10px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.notice_heading {
+    /* padding: 20px; */
+    margin-left: 10px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* .text {
+    border: 2px solid black;
+    padding: 30px 50px;
+    line-height: 2;
+} */
+
+
+.btn {
+    padding: 10px;
+    margin-bottom: 5px;
+    margin-right: 10px;
+}
+
+table {
+    width: 80%;
+    padding: 20px;
+    text-align: left;
+}
+
+th {
+    padding-bottom: 20px;
+}
+
+
+.heading {
+    text-align: center;
+    font-weight: bold;
+    font-size: 30px;
+    margin-top: 40px;
+}
+
+.section1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.bookTour {
+    font-weight: 0;
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.btn1 {
+    margin-left: 10px;
+    padding: 5px 10px;
+    border-radius: 20px;
+}

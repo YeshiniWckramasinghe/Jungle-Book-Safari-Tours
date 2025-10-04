@@ -1,0 +1,52 @@
+.coverImage{
+      background-size: cover; /* Ensure the image covers the full screen */
+      background-position: center; /* Center the image */
+      width: 100vw;
+      height: 100vh;
+      position: relative; /* Enable positioning of text and button */
+} 
+
+
+.container {
+    width: 400px;
+    height: 300px;
+    margin: 100px auto;
+    background-color:rgba(13,14,32,0.77);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border : 2px solid black;
+    position: absolute; /* Positioning the button on top of the image */
+    top: 50%; /* Center vertically */
+    left: 50%; /* Center horizontally */
+    transform: translate(-50%, -50%); /* Align center exactly */
+    padding: 15px 30px;
+  }
+
+
+  h1{
+    border-style: 1px  ;
+    color: aliceblue;
+    text-align: center;
+  }
+
+
+
+  /* Button styling */
+.btn {
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  .btn:hover {
+    background-color: #1f3022;
+}

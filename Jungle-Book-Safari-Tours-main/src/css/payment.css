@@ -1,0 +1,79 @@
+
+
+.container {
+    width: 400px;
+    margin: 100px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border : 2px solid rgb(24, 20, 20);
+}
+
+h1 {
+    text-align: center;
+}
+
+form {
+    display: flex;
+
+    flex-direction: column;
+}
+
+label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"], input[type="month"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+
+
+.card-input {
+    display: flex;
+    align-items: center;
+}
+
+.card-input input {
+    flex-grow: 1;
+}
+
+.card-logo {
+    margin-left:10px;
+    width: 40px;
+    height: 25px;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #1a482b;
+    color: white; 
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #1f3022;
+}
+
+.error-message {
+    color: red;
+    font-size: 12px;
+    margin-top: 5px;
+}

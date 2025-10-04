@@ -1,0 +1,250 @@
+body{
+    font-family: sans-serif;
+    margin: 0;
+    background-color: #e0cd85;
+    padding: 0px;
+    height:auto;
+}
+h4{
+    font-family: Georgia;
+    font-size: 30px;
+    color: #1f3022;
+}
+header{
+    display: flex;
+    width: 100%;
+    padding: 0;
+    position: sticky;
+    top: 0;
+    height: 52px;
+    transition: background-color 0.4s ease-in-out;
+}
+header.scrolled{
+    background-color: #1f3022;
+    opacity: 0.98;
+}
+nav{
+    margin-right: auto;
+    margin-left: -45px;
+}
+nav ul{
+    list-style-type: none;
+    margin-top: 0px;
+    margin-left: 0px;
+    overflow: hidden;
+}
+nav ul li{
+    display: inline-block;
+    margin: 0px 5px 0px 5px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #1f3022;
+    border: 2px solid transparent;
+    transition: 0.5s ease-in-out;
+    display: block;
+    text-align: center;
+    width:100%;
+    height: 32px;
+    margin: 0px;
+    font-family: georgia;
+    text-align: center;
+    padding: 15px 5px 0px 5px;
+    transition: color 0.4s ease-in-out;
+}
+header.scrolled nav ul li a{
+    color: #e0cd85;
+}
+nav ul li a:hover{
+    color:#e0cd85;
+    background-color: #2b3a2dc4;
+}
+#logo{
+    float: left;
+    border: 1px solid #1f3022;
+    margin-top: 0px;
+}
+#admin{
+    margin-left: auto;
+    margin-right: 20px;
+    margin-top: 15px;
+    transition: background-color 0.4s ease-in-out;
+    transition: border-radius 0.4s ease-in-out;
+}
+header.scrolled #admin{
+    background-color: #e0cd85;
+    border-radius: 360%;
+}
+#footerhead{
+    display: inline;
+    color:#e0cd85;
+    position: relative;
+    top: -60px;
+    padding:0;
+}
+.imageLinks h6{
+    color: #c2b06f;
+    font-size: 16px;
+    font-family: georgia;
+}
+.links{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 100px 50px 100px;
+}
+.imageLinks img{
+    padding: 10px;
+    margin-left: -10px;
+}
+footer{
+    color: #1f3022;
+    text-align: center;
+}
+/*resizing the navbar*/
+@media only screen and (max-width: 768px) {
+    nav ul li {
+        display: none;
+    }
+}
+
+.breadcrumb {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.breadcrumb a {
+    color: #0073e6; /* Blue color for links */
+    text-decoration: none;
+    padding: 0 5px;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.breadcrumb {
+    color: #333;
+}
+
+.breadcrumb span {
+    color: black; /* Color for the current page */
+}
+main {
+    padding: 20px;
+}
+
+select {
+    padding: 6px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+	margin-left: 2%;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+h2{
+	margin-left: 2%;
+    font-size: 24px;
+    font-weight: bold;
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+	margin-left: 2%;
+	margin-right: 2%;
+}
+
+li span {
+    flex: 1;
+    padding: 10px;
+    background-color: #f5f5dc; /* Light beige */
+    border: 1px solid #ddd;
+    margin-right: 30px;
+}
+
+button {
+	font-weight: bold;
+    margin-left: 5px;
+    background-color:#9bb55c;
+    border: 1px solid #9bb55c;
+    cursor: pointer;
+	float: right;
+	padding: 9px 15px;
+	border-radius: 20px;
+	outline: none;
+    
+}
+
+button:hover {
+    background-color: #f5f5dc;
+}
+
+/* In admin_notices.css */
+
+table {
+    border-collapse: collapse; /* Collapse cell borders for a cleaner look */
+    border: 1px solid #0b0b0b;
+    background-color: #f5f5dc;
+    width: 90%;
+    border: 1px solid #0b0b0b;
+    overflow-x: auto;
+    max-width: 80%; /* Adjust the maximum width as needed */
+    margin: 0 auto; 
+    overflow-x: auto; 
+
+}
+th, td {
+    border: 1px solid #080808; /* Add borders to individual cells */
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #f5f5dc; 
+    font-weight: bold;
+}
+
+td {
+    padding: 10px; 
+}
+
+.notice-list {
+    list-style: none; 
+    margin: 0;
+    padding: 0;
+}
+
+.notice-list li {
+    border-bottom: 1px solid #ccc; 
+    padding: 10px;
+}
+
+.notice-list li button:hover {
+    background-color: #f5f5dc;
+    cursor: pointer;
+}
+
+.notice-list li:hover {
+    background-color: #f5f5dc;
+}
+
+.edit-button, .delete-button {
+    padding: 10px;
+    background-color: #9bb55c;
+    color: rgb(12, 12, 12);
+    border: none;
+    padding: 5px 10px;
+    border-radius: 20px;
+    cursor: pointer;
+}

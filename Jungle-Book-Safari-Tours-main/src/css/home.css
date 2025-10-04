@@ -1,0 +1,67 @@
+#imageBg{
+    background-image: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url("../images/leopard1.jpeg");
+    background-size: cover;
+    text-align: center;
+    display: grid; 
+    grid-template-rows: 1fr; 
+    place-items: center;
+    height:600px;
+}
+
+#imageBg h1{
+    font-family: georgia;
+    color: #e0cd85;
+    margin-top: 290px;
+    margin-bottom: auto;
+    font-size: 45px;
+}
+.btn{
+    border: 2px solid #c4b274;
+    padding: 10px;
+    color: #c4b274;
+    text-decoration: none;
+    transition: 0.5s ease;
+    font-weight: bold;
+}
+.btn:hover{
+    background-color: #c4b274;
+    color: #1f3022;
+    
+}
+.mainbutton{
+    position: absolute;
+    top: 65%;
+    left: 50%;
+    transform: translate(-50%, 0%);
+}
+.container {
+    display: flex;
+    justify-content: space-between;
+}
+.button-column{
+    background-image: url("../images/map.jpeg");
+}
+.button-column, .text-column {
+    width: 50%;
+    padding: 20px;
+}
+
+.button {
+    display: block;
+    margin-bottom: 10px;
+    border-radius: 360%;
+    background-color: #1f3022;
+    color: #c2b06f;
+    padding: 10px;
+    font-family: georgia;
+    cursor: pointer;
+}
+
+.text-column h4 {
+    font-size: 24px;
+}
+#notices tr, #notices td{
+    display: block;
+    background-color: #1f3022;
+    color:#c2b06f;
+}

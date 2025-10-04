@@ -1,0 +1,130 @@
+body{
+    font-family: sans-serif;
+    margin: 0;
+    background-color: #e0cd85;
+    padding: 0px;
+    height:auto;
+}
+h4{
+    font-family: Georgia;
+    font-size: 30px;
+    color: #1f3022;
+}
+header{
+    display: flex;
+    width: 100%;
+    padding: 0;
+    position: sticky;
+    top: 0;
+    height: 52px;
+    transition: background-color 0.4s ease-in-out;
+}
+header.scrolled{
+    background-color: #1f3022;
+    opacity: 0.98;
+}
+nav{
+    margin-right: auto;
+    margin-left: -45px;
+}
+nav ul{
+    list-style-type: none;
+    margin-top: 0px;
+    margin-left: 0px;
+    overflow: hidden;
+}
+nav ul li{
+    display: inline-block;
+    margin: 0px 5px 0px 5px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #1f3022;
+    border: 2px solid transparent;
+    transition: 0.5s ease-in-out;
+    display: block;
+    text-align: center;
+    width:100%;
+    height: 32px;
+    margin: 0px;
+    font-family: georgia;
+    text-align: center;
+    padding: 15px 5px 0px 5px;
+    transition: color 0.4s ease-in-out;
+}
+header.scrolled nav ul li a{
+    color: #e0cd85;
+}
+nav ul li a:hover{
+    color:#e0cd85;
+    background-color: #2b3a2dc4;
+}
+#logo{
+    float: left;
+    margin-top: 0px;
+}
+#admin{
+    margin-left: auto;
+    margin-right: 20px;
+    margin-top: 15px;
+    transition: background-color 0.4s ease-in-out;
+    transition: border-radius 0.4s ease-in-out;
+}
+header.scrolled #admin{
+    background-color: #e0cd85;
+    border-radius: 360%;
+}
+#footerhead{
+    display: inline;
+    color:#e0cd85;
+    position: relative;
+    top: -60px;
+    padding:0;
+}
+.imageLinks h6{
+    color: #c2b06f;
+    font-size: 16px;
+    font-family: georgia;
+}
+.links{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 100px 50px 100px;
+}
+.imageLinks img{
+    padding: 10px;
+    margin-left: -10px;
+}
+footer{
+    color: #1f3022;
+    text-align: center;
+}
+/*resizing the navbar*/
+@media only screen and (max-width: 768px) {
+    nav ul li {
+        display: none;
+    }
+}
+.breadcrumb {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.breadcrumb a {
+    color: #0073e6; /* Blue color for links */
+    text-decoration: none;
+    padding: 0 5px;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.breadcrumb {
+    color: #333;
+}
+
+.breadcrumb span {
+    color: black; /* Color for the current page */
+}

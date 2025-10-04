@@ -1,0 +1,35 @@
+
+
+main {
+    flex: 1;
+    padding: 20px;
+    
+}
+
+h1{
+    font-family: cursive;
+}
+
+
+.notices {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+   
+}
+.notice {
+    border: 2px solid white;
+    background-color:#dbac5e;
+    padding: 10px;
+   
+}
+.notice-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+.notice-content {
+    display: none;
+    padding-top: 10px;
+}

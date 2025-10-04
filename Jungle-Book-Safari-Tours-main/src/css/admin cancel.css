@@ -1,0 +1,47 @@
+
+main {
+    padding: 0px;
+}
+
+form {
+	background-color: #f5f5dc;;
+    max-width:600px;
+    margin:20px;
+	margin-left: 35%;
+	max-width: 80%;
+	padding: 20px;
+	height: 500px;
+	width: 400px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+input[type="date"] {
+    width: 500px;
+    padding: 8px;
+    border: 1px solid #ccc;
+}
+
+#bookings {
+    margin-top: 20px;
+}
+button {
+	font-weight: bold;
+    float: right;
+	padding: 9px 15px;
+	border-radius: 20px;
+	outline: none;
+	background-color: #9bb55c;
+	border: 1px solid #9bb55c;
+	cursor: pointer;
+}
+
+h1 {
+	font-family: libre Baskerville;
+    color: #256a2b;
+    text-align: center;
+}

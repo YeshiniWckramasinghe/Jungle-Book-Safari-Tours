@@ -1,0 +1,41 @@
+.coverImage{
+    background-size: cover; /* Ensure the image covers the full screen */
+    background-position: center; /* Center the image */
+    width: 100vw;
+    height: 100vh;
+     position: relative; /* Enable positioning of text and button */
+} 
+
+
+  .container h1{
+    position: absolute;
+    border-style: 1px  ;
+    color: black;
+    text-align: center;
+    top: 100%; /* Center vertically */
+    left: 0%; /* Center horizontally */
+    
+  }
+  main {
+    margin: 0 ;
+}
+
+.blog-post {
+    border: 1px solid #ccc;
+    
+    padding: 20px;
+    margin-top: none;
+    background-color: #6a8246;
+}
+
+.blog-post h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.blog-content {
+    font-size: 18px;
+    line-height: 1.6;
+}
+    
+  

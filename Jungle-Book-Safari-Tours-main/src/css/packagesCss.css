@@ -1,0 +1,53 @@
+*{
+	font-family:Georgia;
+}
+.container {
+	background-image: url("../images/bgPack.png");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	display: flex;
+	justify-content: space-around;
+	padding: 20px;
+}
+
+.box {
+	border: 2px solid #000000;
+	background-color: #3c4e39;
+	padding: 10px;
+	width: 220px;
+	height: 450px;
+	text-align: left;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-between;
+	word-wrap: break-word;
+	box-sizing:border-box;
+}
+
+h2{
+	margin-bottom: 0px;
+	text-align:center;
+}
+.box ul{
+	font-size:16px;
+}
+.box p {
+	flex-grow: 1;
+	font-size: 18px;
+	align-self: center;
+
+}
+.box button {
+    padding: 10px 15px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+	align-self: center;
+}
+
+.box button:hover {
+    background-color: #152f04;
+}
